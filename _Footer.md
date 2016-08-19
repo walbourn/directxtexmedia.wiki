@@ -1,0 +1,1 @@
+This repro contains a test images from numerous sources, and thus is subject to various third-party copyright limitations.
