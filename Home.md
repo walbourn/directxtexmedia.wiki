@@ -4,10 +4,12 @@ This repo contains the media for the [DirectXTex](https://github.com/Microsoft/D
 
 # Sources
 
+[Microsoft DirectX SDK](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx)
+
 [The "official" test-suite for PNG](http://www.schaik.com/pngsuite/)
 
 [JSC Digital Image Collection](https://images.jsc.nasa.gov/)
 
 [JPEG-XR Conformance Suite](http://www.itu.int/net/itu-t/sigdb/speimage/ImageForm-s.aspx?val=10100834)
 
-[DirectX SDK](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx)
+[LibTif Test Images](ftp://ftp.remotesensing.org/pub/libtiff/tiff-4.0.1.tar.gz)
