@@ -12,4 +12,6 @@ This repo contains the media for the [DirectXTex](https://github.com/Microsoft/D
 
 [JPEG-XR Conformance Suite](http://www.itu.int/net/itu-t/sigdb/speimage/ImageForm-s.aspx?val=10100834)
 
+[Kodak Lossless True Color Image Suite](http://r0k.us/graphics/kodak/index.html)
+
 [LibTiff Test Images](ftp://ftp.remotesensing.org/pub/libtiff/tiff-4.0.1.tar.gz)
