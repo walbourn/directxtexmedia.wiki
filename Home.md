@@ -17,3 +17,5 @@ This repo contains the media for the [DirectXTex](https://github.com/Microsoft/D
 [LibTiff Test Images](ftp://ftp.remotesensing.org/pub/libtiff/tiff-4.0.1.tar.gz)
 
 [TGA 2.0 conformance suite](http://googlesites.inequation.org/tgautilities)
+
+[BMP Test Suite](http://bmptestsuite.sourceforge.net/)
