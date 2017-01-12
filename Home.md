@@ -8,6 +8,8 @@ This repo contains the media for the [DirectXTex](https://github.com/Microsoft/D
 
 [The "official" test-suite for PNG](http://www.schaik.com/pngsuite/)
 
+[LibTiff test images](http://libtiff.org/)
+
 [JSC Digital Image Collection](https://images.jsc.nasa.gov/)
 
 [JPEG-XR Conformance Suite](http://www.itu.int/net/itu-t/sigdb/speimage/ImageForm-s.aspx?val=10100834)
