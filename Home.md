@@ -6,6 +6,8 @@ This repo contains the media for the [DirectXTex](https://github.com/Microsoft/D
 
 [Microsoft DirectX SDK](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx)
 
+[XNA Game Studio Samples](https://github.com/SimonDarksideJ/XNAGameStudio/) [archive]
+
 [The "official" test-suite for PNG](http://www.schaik.com/pngsuite/)
 
 [LibTiff test images](http://libtiff.org/)
