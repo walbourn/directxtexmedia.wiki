@@ -21,3 +21,5 @@ This repo contains the media for the [DirectXTex](https://github.com/Microsoft/D
 [TGA 2.0 conformance suite](http://googlesites.inequation.org/tgautilities)
 
 [BMP Test Suite](http://bmptestsuite.sourceforge.net/)
+
+[EXR Test Images](https://github.com/AcademySoftwareFoundation/openexr-images)
